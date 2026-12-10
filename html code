@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learnify — Online Learning Platform</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Stylee.css">
+</head>
+<body>
+
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="#" class="brand-logo" aria-label="Learnify Home">Learnify</a>
+
+      <form class="header-search" role="search" aria-label="Course search">
+        <label for="header-search-input" class="visually-hidden">Search courses, topics</label>
+        <input type="search" id="header-search-input" placeholder="Search courses, topics..." aria-label="Search courses, topics">
+        <button type="submit" aria-label="Submit search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </form>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="auth-buttons">
+        <a href="#contact" class="btn btn-outline">Login</a>
+        <a href="#pricing" class="btn btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-content">
+        <h1>Unlock Your Potential with Online Learning</h1>
+        <p>Join thousands of learners and access top-rated courses from expert instructors. Learn anytime, anywhere.</p>
+
+        <form class="hero-search-form" aria-label="Find courses">
+          <label for="hero-course-input" class="visually-hidden">What do you want to learn?</label>
+          <input type="text" id="hero-course-input" placeholder="What do you want to learn?" required>
+          <button type="submit" class="btn btn-primary btn-lg">Find Courses</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Popular Categories Section -->
+    <section id="categories" class="section categories-section">
+      <div class="container">
+        <h2 class="section-title text-center">Popular Categories</h2>
+
+        <div class="categories-grid">
+          <article class="category-card">
+            <div class="category-icon" aria-hidden="true">💻</div>
+            <h3>Development</h3>
+          </article>
+          <article class="category-card">
+            <div class="category-icon" aria-hidden="true">🎨</div>
+            <h3>Design</h3>
+          </article>
+          <article class="category-card">
+            <div class="category-icon" aria-hidden="true">📈</div>
+            <h3>Business</h3>
+          </article>
+          <article class="category-card">
+            <div class="category-icon" aria-hidden="true">🗣️</div>
+            <h3>Languages</h3>
+          </article>
+          <article class="category-card">
+            <div class="category-icon" aria-hidden="true">📚</div>
+            <h3>Academics</h3>
+          </article>
+          <article class="category-card">
+            <div class="category-icon" aria-hidden="true">🎵</div>
+            <h3>Music</h3>
+          </article>
+          <article class="category-card">
+            <div class="category-icon" aria-hidden="true">🧘</div>
+            <h3>Lifestyle</h3>
+          </article>
+          <article class="category-card">
+            <div class="category-icon" aria-hidden="true">🧪</div>
+            <h3>Science</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Courses Section with Visual Filter Bar -->
+    <section id="courses" class="section courses-section">
+      <div class="container">
+        <div class="courses-header">
+          <h2 class="section-title">Featured Courses</h2>
+
+          <aside class="filter-bar" aria-label="Course filters">
+            <div class="filter-group">
+              <label for="filter-level">Level:</label>
+              <select id="filter-level">
+                <option value="all">All</option>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-price">Price:</label>
+              <select id="filter-price">
+                <option value="all">All</option>
+                <option value="free">Free</option>
+                <option value="paid">Paid</option>
+              </select>
+            </div>
+
+            <label class="checkbox-label" for="filter-cert">
+              <input type="checkbox" id="filter-cert">
+              <span>Certificate</span>
+            </label>
+          </aside>
+        </div>
+
+        <div class="courses-grid">
+          <!-- Course Card 1 -->
+          <article class="course-card">
+            <img src="https://unsplash.com" alt="Laptops on a desk showing code for web development" class="course-img">
+            <div class="course-body">
+              <span class="course-badge">Development</span>
+              <h3>Modern Web Development Bootcamp</h3>
+              <p class="course-instructor">By Dr. Angela Yu</p>
+              <div class="course-rating" aria-label="Rated 4.8 out of 5 stars">
+                <span class="stars">★★★★★</span> <span>(4.8)</span>
+              </div>
+              <div class="course-footer">
+                <span class="course-price">$49.99</span>
+                <a href="#pricing" class="btn btn-outline btn-sm">Enroll Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course Card 2 -->
+          <article class="course-card">
+            <img src="https://unsplash.com" alt="Student holding design notebooks and color swatches" class="course-img">
+            <div class="course-body">
+              <span class="course-badge">Design</span>
+              <h3>Graphic Design Masterclass</h3>
+              <p class="course-instructor">By Lindsay Marsh</p>
+              <div class="course-rating" aria-label="Rated 4.5 out of 5 stars">
+                <span class="stars">★★★★★</span> <span>(4.5)</span>
+              </div>
+              <div class="course-footer">
+                <span class="course-price">$39.99</span>
+                <a href="#pricing" class="btn btn-outline btn-sm">Enroll Now</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course Card 3 -->
+          <article class="course-card">
+            <img src="https://unsplash.com" alt="Data analytics charts and code on a dark screen" class="course-img">
+            <div class="course-body">
+              <span class="course-badge">Business</span>
+              <h3>Business Analytics Fundamentals</h3>
+              <p class="course-instructor">By Prof. Chris Haroun</p>
+              <div class="course-rating" aria-label="Rated 4.7 out of 5 stars">
+                <span class="stars">★★★★★</span> <span>(4.7)</span>
+              </div>
+              <div class="course-footer">
+                <span class="course-price">$54.99</span>
+                <a href="#pricing" class="btn btn-outline btn-sm">Enroll Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials-section">
+      <div class="container">
+        <h2 class="section-title text-center">What Our Students Say</h2>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <p class="quote">"Learnify helped me transition from retail into a full-time frontend developer role in just six months. The projects are practical and clear."</p>
+            <div class="student-info">
+              <img src="https://unsplash.com" alt="Portrait of Sarah Jenkins">
+              <div>
+                <h4>Sarah Jenkins</h4>
+                <span>Frontend Developer</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="quote">"The Graphic Design Masterclass gave me the confidence to launch my own freelance studio. Best investment I have made in my career."</p>
+            <div class="student-info">
+              <img src="https://unsplash.com" alt="Portrait of Marcus Vance">
+              <div>
+                <h4>Marcus Vance</h4>
+                <span>UI/UX Designer</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
